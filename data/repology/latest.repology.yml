@@ -87,6 +87,17 @@
     - donovanglover@github
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: rucola
+  visiblename: rucola
+  version: 0.10.0
+  origversion: null
+  status: newest
+  summary: Terminal-based markdown note manager
+  maintainers:
+    - donovanglover@github
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_unstable
   srcname: rucola
   visiblename: rucola
@@ -98,17 +109,6 @@
     - donovanglover@github
   licenses:
     - GPL-3.0-or-later
-- repo: parabola
-  subrepo: extra
-  srcname: rucola
-  binname: rucola
-  visiblename: rucola
-  version: 0.10.0
-  origversion: 0.10.0-1
-  status: newest
-  summary: Terminal-based markdown note manager
-  licenses:
-    - GPL-3.0-only
 - repo: pkgsrc_2026_2
   srcname: textproc/rucola
   binname: rucola
